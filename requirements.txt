@@ -1,0 +1,10 @@
+django
+langchain
+langchain-community
+langchain-ollama
+langchain-text-splitters
+langchain-core
+langchain-classic
+PyPDF2
+faiss-cpu
+sentence-transformers
